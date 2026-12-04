@@ -1,0 +1,1 @@
+Run 0 đạt pass^1 43.0%, Run 3 đạt 90.0%, gap là +47.0 điểm phần trăm. Các delta lần lượt: Harness +24.0 pp (+51.1% của gap), Simulator +7.0 pp (+14.9% của gap), Model +16.0 pp (+34.0% của gap). Lớp Harness có |Δ| lớn nhất (+24 passes), nên cải thiện lớp này là priority #1. Run 3 so với GV reference 90.0% có replication residual +0 passes (+0.0 điểm phần trăm).

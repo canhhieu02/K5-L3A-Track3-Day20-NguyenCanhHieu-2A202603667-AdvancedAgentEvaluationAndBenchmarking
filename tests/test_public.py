@@ -408,6 +408,9 @@ def test_validate_manifest_rejects_latest():
     bad = copy.deepcopy(good)
     bad["harness"]["dirty"] = True
     assert manifest.validate_manifest(bad), "should reject a manifest frozen from a dirty harness"
+    bad = copy.deepcopy(good)
+    bad["benchmark"]["audit_exclusions"] = [{"id": "retail_001", "reason": []}]
+    assert manifest.validate_manifest(bad), "should report an invalid exclusion reason instead of raising"
 
 
 def test_report_integrity_detects_tampering(tmp_path, monkeypatch):
